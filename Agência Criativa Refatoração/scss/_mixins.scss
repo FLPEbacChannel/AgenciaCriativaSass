@@ -1,0 +1,19 @@
+@mixin container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+@mixin botao($bg, $color) {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: $bg;
+  color: $color;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: 0.3s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}

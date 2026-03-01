@@ -1,0 +1,58 @@
+@use 'variaveis' as *;
+@use 'mixins' as *;
+
+// BOTÃO
+.btn {
+  @include botao($cor-clara, $cor-primaria);
+
+  &--primary {
+    @include botao($cor-clara, $cor-primaria);
+  }
+}
+
+// CARD
+.card {
+  background: $cor-clara;
+  padding: $espacamento-medio;
+  border-radius: 8px;
+}
+
+// FORM
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: $espacamento-pequeno;
+
+  input,
+  textarea,
+  button {
+    padding: calc($espacamento-pequeno + 0.2rem);
+    border: none;
+  }
+
+  button {
+    background: $cor-primaria;
+    color: $cor-clara;
+    cursor: pointer;
+  }
+}
+
+// RESPONSIVO
+@media (max-width: 768px) {
+
+  .header__menu {
+    flex-direction: column;
+  }
+
+  .sobre__valores {
+    flex-direction: column;
+  }
+
+  .contato__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner__title {
+    font-size: 1.8rem;
+  }
+}
